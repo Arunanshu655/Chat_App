@@ -1,0 +1,24 @@
+# Build
+target/
+build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.class
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+application*.yml
+application*.properties
+
+
+*.zip
